@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Classic Tote | Simmy Bags</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        .image-gallery-thumbnail.active {
+            border: 2px solid #cd9c3f;
+        }
+    </style>
+</head>
+<body class="font-lato bg-ivory-50 text-gray-900">
+    <custom-navbar></custom-navbar>
+    
+    <!-- Product Section -->
+    <section class="py-12 px-4">
+        <div class="max-w-7xl mx-auto">
+            <!-- Breadcrumbs -->
+            <div class="text-sm mb-6">
+                <a href="/" class="text-gray-500 hover:text-gold-500">Home</a> / 
+                <a href="/shop.html" class="text-gray-500 hover:text-gold-500">Shop</a> / 
+                <a href="/shop.html?collection=classic" class="text-gray-500 hover:text-gold-500">The Classic Line</a> / 
+                <span class="text-black">The Classic Tote</span>
+            </div>
+
+            <!-- Product Details -->
+            <div class="flex flex-col lg:flex-row gap-12">
+                <!-- Product Images -->
+                <div class="lg:w-1/2">
+                    <div class="relative mb-4 overflow-hidden bg-white p-4">
+                        <img id="mainImage" src="http://static.photos/luxury/1024x576/14" alt="The Classic Tote" class="w-full h-auto object-cover cursor-zoom-in">
+                        <button class="absolute top-4 right-4 bg-white p-2 rounded-full shadow-md hover:bg-gray-100">
+                            <i data-feather="heart" class="w-5 h-5"></i>
+                        </button>
+                    </div>
+                    <div class="grid grid-cols-4 gap-2">
+                        <button class="border hover:border-gold-500 p-1 image-thumbnail" onclick="changeImage('http://static.photos/luxury/1024x576/14')">
+                            <img src="http://static.photos/luxury/200x200/14" alt="The Classic Tote" class="w-full h-20 object-cover">
+                        </button>
+                        <button class="border hover:border-gold-500 p-1 image-thumbnail" onclick="changeImage('http://static.photos/luxury/1024x576/15')">
+                            <img src="http://static.photos/luxury/200x200/15" alt="The Classic Tote Side View" class="w-full h-20 object-cover">
+                        </button>
+                        <button class="border hover:border-gold-500 p-1 image-thumbnail" onclick="changeImage('http://static.photos/luxury/1024x576/16')">
+                            <img src="http://static.photos/luxury/200x200/16" alt="The Classic Tote Interior" class="w-full h-20 object-cover">
+                        </button>
+                        <button class="border hover:border-gold-500 p-1 image-thumbnail" onclick="changeImage('http://static.photos/luxury/1024x576/17')">
+                            <img src="http://static.photos/luxury/200x200/17" alt="The Classic Tote Details" class="w-full h-20 object-cover">
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Product Info -->
+                <div class="lg:w-1/2">
+                    <h1 class="text-3xl font-playfair mb-2">The Classic Tote</h1>
+                    <p class="text-gold-500 font-medium mb-4">The Classic Line</p>
+                    <p class="text-2xl font-medium mb-6">$1,250</p>
+                    
+                    <div class="mb-6">
+                        <div class="flex items-center gap-2 mb-2">
+                            <div class="flex">
+                                <i data-feather="star" class="w-4 h-4 fill-gold-500 text-gold-500"></i>
+                                <i data-feather="star" class="w-4 h-4 fill-gold-500 text-gold-500"></i>
+                                <i data-feather="star" class="w-4 h-4 fill-gold-500 text-gold-500"></i>
+                                <i data-feather="star" class="w-4 h-4 fill-gold-500 text-gold-500"></i>
+                                <i data-feather="star" class="w-4 h-4 fill-gold-500 text-gold-500"></i>
+                            </div>
+                            <span class="text-sm text-gray-600">(24 Reviews)</span>
+                        </div>
+                        <a href="#reviews" class="text-sm text-gray-600 hover:text-gold-500">Read Reviews</a>
+                    </div>
+
+                    <p class="mb-6">The timeless silhouette of our Classic Tote is crafted from the finest Italian leather, with hand-stitched details and gold-tone hardware. Perfect for everyday elegance.</p>
+
+                    <div class="mb-6">
+                        <h3 class="font-medium mb-2">Color</h3>
+                        <div class="flex gap-2">
+                            <button class="w-8 h-8 rounded-full bg-black border border-gray-300 focus:outline-none focus:ring-2 focus:ring-gold-500"></button>
+                            <button class="w-8 h-8 rounded-full bg-ivory-500 border border-gray-300 focus:outline-none focus:ring-2 focus:ring-gold-500"></button>
+                            <button class="w-8 h-8 rounded-full bg-gray-300 border border-gray-300 focus:outline-none focus:ring-2 focus:ring-gold-500"></button>
+                            <button class="w-8 h-8 rounded-full bg-red-300 border border-gray-300 focus:outline-none focus:ring-2 focus:ring-gold-500"></button>
+                        </div>
+                    </div>
+
+                    <div class="mb-6">
+                        <h3 class="font-medium mb-2">Size</h3>
+                        <div class="flex gap-2">
+                            <button class="px-4 py-2 border border-gray-300 hover:border-black focus:outline-none">Small</button>
+                            <button class="px-4 py-2 border border-black bg-black text-white">Medium</button>
+                            <button class="px-4 py-2 border border-gray-300 hover:border-black focus:outline-none">Large</button>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-col sm:flex-row gap-4 mb-8">
+                        <div class="flex border border-gray-300">
+                            <button class="px-4 py-2 hover:bg-gray-100">-</button>
+                            <input type="number" value="1" min="1" class="w-16 text-center border-x border-gray-300 focus:outline-none">
+                            <button class="px-4 py-2 hover:bg-gray-100">+</button>
+                        </div>
+                        <button class="flex-grow bg-black text-white py-3 hover:bg-gray-800 transition-colors flex items-center justify-center gap-2">
+                            <i data-feather="shopping-bag" class="w-5 h-5"></i> Add to Bag
+                        </button>
+                    </div>
+
+                    <div class="border-t border-b border-gray-200 py-4 mb-6">
+                        <div class="flex justify-between items-center cursor-pointer" onclick="toggleAccordion('details')">
+                            <h3 class="font-medium">Product Details</h3>
+                            <i data-feather="chevron-down" class="w-5 h-5 transition-transform duration-300" id="details-icon"></i>
+                        </div>
+                        <div id="details-content" class="mt-3 hidden">
+                            <ul class="list-disc pl-5 space-y-2 text-sm">
+                                <li>Dimensions: 12" x 10" x 6"</li>
+                                <li>Handcrafted Italian leather</li>
+                                <li>Gold-tone hardware</li>
+                                <li>Interior zip pocket and two slip pockets</li>
+                                <li>Detachable shoulder strap (18" drop)</li>
+                                <li>Dust bag included</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="border-b border-gray-200 py-4">
+                        <div class="flex justify-between items-center cursor-pointer" onclick="toggleAccordion('shipping')">
+                            <h3 class="font-medium">Shipping & Returns</h3>
+                            <i data-feather="chevron-down" class="w-5 h-5 transition-transform duration-300" id="shipping-icon"></i>
+                        </div>
+                        <div id="shipping-content" class="mt-3 hidden">
+                            <p class="text-sm mb-2">Free express shipping on all orders. Delivery within 2-3 business days.</p>
+                            <p class="text-sm">Easy returns within 14 days of delivery. Full refund or exchange.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Tabs -->
+            <div class="mt-16">
+                <div class="border-b border-gray-200">
+                    <nav class="flex space-x-8">
+                        <button class="py-4 px-1 border-b-2 border-black font-medium">Description</button>
+                        <button class="py-4 px-1 border-b-2 border-transparent hover:text-gray-700">Materials & Care</button>
+                        <button class="py-4 px-1 border-b-2 border-transparent hover:text-gray-700">Reviews</button>
+                    </nav>
+                </div>
+
+                <div class="py-8">
+                    <div class="prose max-w-none">
+                        <h3 class="font-playfair text-2xl mb-4">The Epitome of Elegance</h3>
+                        <p class="mb-4">The Classic Tote is designed for the modern woman who appreciates timeless style and exceptional craftsmanship. Each piece is handcrafted by our master artisans in Florence, Italy, using techniques passed down through generations.</p>
+                        <p class="mb-4">The supple Italian leather develops a beautiful patina over time, making your bag uniquely yours. The structured silhouette maintains its shape while offering ample space for your daily essentials.</p>
+                        <h3 class="font-playfair text-2xl mb-4 mt-8">Features</h3>
+                        <ul class="list-disc pl-5 space-y-2 mb-4">
+                            <li>Hand-stitched leather handles with a comfortable drop length</li>
+                            <li>Secure snap closure with signature gold-tone hardware</li>
+                            <li>Reinforced bottom corners for durability</li>
+                            <li>Subtle branding with embossed logo on interior</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- You May Also Like -->
+            <div class="mt-16">
+                <h2 class="text-2xl font-playfair mb-8">You May Also Like</h2>
+                <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8">
+                    <div class="product-card bg-white group">
+                        <div class="relative overflow-hidden">
+                            <img src="http://static.photos/luxury/640x360/18" alt="Simmy Shoulder Bag" class="w-full h-80 object-cover img-zoom">
+                            <div class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                                <button class="bg-white text-black px-6 py-2 hover:bg-black hover:text-white transition-colors duration-300">Quick View</button>
+                            </div>
+                        </div>
+                        <div class="p-4">
+                            <h3 class="font-medium mb-1">Shoulder Bag</h3>
+                            <p class="text-gray-600 text-sm mb-2">The Classic Line</p>
+                            <p class="text-black font-medium">$1,200</p>
+                        </div>
+                    </div>
+
+                    <div class="product-card bg-white group">
+                        <div class="relative overflow-hidden">
+                            <img src="http://static.photos/luxury/640x360/19" alt="Simmy Leather Clutch" class="w-full h-80 object-cover img-zoom">
+                            <div class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                                <button class="bg-white text-black px-6 py-2 hover:bg-black hover:text-white transition-colors duration-300">Quick View</button>
+                            </div>
+                        </div>
+                        <div class="p-4">
+                            <h3 class="font-medium mb-1">Leather Clutch</h3>
+                            <p class="text-gray-600 text-sm mb-2">Signature Leather</p>
+                            <p class="text-black font-medium">$890</p>
+                        </div>
+                    </div>
+
+                    <div class="product-card bg-white group">
+                        <div class="relative overflow-hidden">
+                            <img src="http://static.photos/luxury/640x360/20" alt="Simmy Mini Satchel" class="w-full h-80 object-cover img-zoom">
+                            <div class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                                <button class="bg-white text-black px-6 py-2 hover:bg-black hover:text-white transition-colors duration-300">Quick View</button>
+                            </div>
+                        </div>
+                        <div class="p-4">
+                            <h3 class="font-medium mb-1">Mini Satchel</h3>
+                            <p class="text-gray-600 text-sm mb-2">The Classic Line</p>
+                            <p class="text-black font-medium">$1,100</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <custom-footer></custom-footer>
+
+    <script src="components/navbar.js"></script>
+    <script src="components/footer.js"></script>
+    <script src="script.js"></script>
+    <script>
+        feather.replace();
+        
+        function changeImage(src) {
+            document.getElementById('mainImage').src = src;
+            // Update active thumbnail
+            document.querySelectorAll('.image-thumbnail').forEach(thumb => {
+                thumb.classList.remove('border-gold-500');
+            });
+            event.currentTarget.classList.add('border-gold-500');
+        }
+        
+        function toggleAccordion(id) {
+            const content = document.getElementById(`${id}-content`);
+            const icon = document.getElementById(`${id}-icon`);
+            
+            content.classList.toggle('hidden');
+            if (content.classList.contains('hidden')) {
+                icon.style.transform = 'rotate(0deg)';
+            } else {
+                icon.style.transform = 'rotate(180deg)';
+            }
+        }
+    </script>
+</body>
+</html>

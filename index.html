@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simmy Bags - Luxury Handbags</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body class="font-lato bg-ivory-50 text-gray-900">
+    <custom-navbar></custom-navbar>
+    
+    <!-- Hero Section -->
+    <section class="relative h-screen overflow-hidden">
+        <div class="absolute inset-0 bg-black/30 z-10"></div>
+        <video autoplay muted loop playsinline class="w-full h-full object-cover">
+  <source src="idd1.mp4" type="video/mp4" />
+  Your browser does not support the video tag.
+</video>
+        <div class="absolute inset-0 flex flex-col justify-center items-center text-center z-20 px-4">
+            <h1 class="text-5xl md:text-7xl font-playfair font-bold text-white mb-6">Simmy Bags</h1>
+            <p class="text-xl md:text-2xl text-gold-200 mb-8">Elegance in Every Stitch</p>
+            <a href="shop.html" class="bg-transparent border-2 border-gold-500 text-gold-500 hover:bg-gold-500 hover:text-white px-8 py-3 rounded-none transition-all duration-300 font-medium">Explore the Collection</a>
+        </div>
+    </section>
+
+    <!-- Featured Collections -->
+    <section class="py-20 px-4">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="text-3xl font-playfair text-center mb-12">Our Signature Collections</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Collection 1 -->
+                <div class="relative group overflow-hidden h-96">
+                    <img src="item1.jpg" alt="Classic Line" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                    <div class="absolute inset-0 bg-black/40 flex items-end p-6">
+                        <div>
+                            <h3 class="text-2xl font-playfair text-white mb-2">The Classic Line</h3>
+                            <a href="shop.html" class="text-gold-300 hover:text-gold-100 flex items-center gap-2">
+                                View Collection <i data-feather="arrow-right" class="w-4 h-4"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Collection 2 -->
+                <div class="relative group overflow-hidden h-96">
+                    <img src="item2.jpg" alt="Evening Glam" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                    <div class="absolute inset-0 bg-black/40 flex items-end p-6">
+                        <div>
+                            <h3 class="text-2xl font-playfair text-white mb-2">Evening Glam</h3>
+                            <a href="shop.html" class="text-gold-300 hover:text-gold-100 flex items-center gap-2">
+                                View Collection <i data-feather="arrow-right" class="w-4 h-4"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Collection 3 -->
+                <div class="relative group overflow-hidden h-96">
+                    <img src="item3.jpg" alt="Signature Leather" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                    <div class="absolute inset-0 bg-black/40 flex items-end p-6">
+                        <div>
+                            <h3 class="text-2xl font-playfair text-white mb-2">Signature Leather</h3>
+                            <a href="shop.html" class="text-gold-300 hover:text-gold-100 flex items-center gap-2">
+                                View Collection <i data-feather="arrow-right" class="w-4 h-4"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Craftsmanship Section -->
+    <section class="py-20 bg-black text-white px-4">
+        <div class="max-w-7xl mx-auto">
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <div class="md:w-1/2">
+                    <img src="item4.jpg" alt="Craftsmanship" class="w-full h-auto">
+                </div>
+                <div class="md:w-1/2">
+                    <h2 class="text-3xl font-playfair mb-6">Timeless Craftsmanship</h2>
+                    <p class="mb-6">Each Simmy Bag is meticulously crafted by our master artisans, using only the finest materials sourced from around the world. Our dedication to quality ensures your bag will stand the test of time.</p>
+                    <a href="about.html" class="inline-block border border-white text-white hover:bg-white hover:text-black px-6 py-3 transition-all duration-300">Our Story</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="py-20 bg-gold-50 px-4">
+        <div class="max-w-3xl mx-auto text-center">
+            <h2 class="text-3xl font-playfair mb-6">Join the Simmy Society</h2>
+            <p class="mb-8">Receive exclusive early access to new collections, private events, and styling advice from our fashion consultants.</p>
+            <form class="flex flex-col md:flex-row gap-4 max-w-md mx-auto">
+                <input type="email" placeholder="Your email address" class="flex-grow px-4 py-3 border border-gray-300 focus:outline-none focus:border-gold-500">
+                <button type="submit" class="bg-black text-white px-6 py-3 hover:bg-gray-800 transition-colors duration-300">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+    <custom-footer></custom-footer>
+
+    <script src="components/navbar.js"></script>
+    <script src="components/footer.js"></script>
+    <script src="script.js"></script>
+    <script>
+        feather.replace();
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        gold: {
+                            50: '#faf7f0',
+                            100: '#f5ecdb',
+                            200: '#ebd8b4',
+                            300: '#e1c48d',
+                            400: '#d7b066',
+                            500: '#cd9c3f',
+                            600: '#a47d32',
+                            700: '#7b5e26',
+                            800: '#523e19',
+                            900: '#291f0d',
+                        },
+                        ivory: {
+                            50: '#fffdfa',
+                            100: '#fffbf5',
+                            200: '#fff6eb',
+                            300: '#fff2e0',
+                            400: '#ffedd6',
+                            500: '#ffe9cc',
+                            600: '#ccbaa3',
+                            700: '#998c7a',
+                            800: '#665d52',
+                            900: '#332f29',
+                        }
+                    },
+                    fontFamily: {
+                        playfair: ['"Playfair Display"', 'serif'],
+                        lato: ['Lato', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</body>
+</html>
